@@ -94,3 +94,4 @@ The best model is automatically saved to `models/best_model.pkl`.
 ## Tech Stack
 
 Python, pandas, scikit-learn, XGBoost, imbalanced-learn (SMOTE), Streamlit, matplotlib, seaborn
+# customer-churn-prediction
